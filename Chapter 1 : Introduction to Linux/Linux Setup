@@ -14,4 +14,4 @@ Using Docker Container -
 2- Open Powershell -
 docker --version 
 
-3- 
+3- Now Install Windows Subsytem for Linux 
