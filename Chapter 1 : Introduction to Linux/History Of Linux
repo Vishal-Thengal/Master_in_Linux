@@ -1,0 +1,266 @@
+# History of Linux
+
+To understand Linux, we should first understand **Unix**, because Linux was heavily inspired by Unix.
+
+## 1. Evolution of Unix
+
+### 1960s – Multics Project
+In the 1960s, researchers at **MIT, Bell Labs, and General Electric** worked on a large operating system called **Multics**.
+The project was very ambitious but became complex.
+
+### 1969 – Unix was created
+After Bell Labs left the Multics project, **Ken Thompson** created a smaller operating system at Bell Labs.
+Later, **Dennis Ritchie** joined him, and Unix evolved significantly.
+A major milestone was the creation of the **C programming language**, which allowed Unix to be rewritten in C.
+
+This made Unix:
+* Portable
+* Easier to maintain
+* Capable of running on different hardware
+
+### 1970s – Unix becomes popular
+Unix was initially used mainly in universities and research institutions.
+Its design introduced important concepts:
+* Multiuser system
+* Multitasking
+* Hierarchical filesystem
+* Powerful command-line interface
+* Small utilities that can be combined together
+
+A famous Unix philosophy is:
+> **"Do one thing and do it well."**
+
+### 1980s and 1990s – Unix fragmentation
+Different companies created their own Unix versions:
+* **BSD** — University of California, Berkeley
+* **SunOS / Solaris** — Sun Microsystems
+* **AIX** — IBM
+* **HP-UX** — Hewlett-Packard
+* **Unix System V** — AT&T
+
+This resulted in many Unix variants.
+---
+
+
+# 2. Evolution of Linux
+
+## 1991 – Linux is born
+
+A Finnish student named **Linus Torvalds** started developing a free Unix-like operating system kernel.
+
+His goal was to create a Unix-like system that could run on his personal computer.
+
+He announced the project publicly in 1991.
+
+The original Linux was only a **kernel**.
+
+### Important distinction
+
+The complete operating system is usually created by combining:
+
+```text
+Linux Kernel
+      +
+GNU Tools
+      +
+System Utilities
+      +
+Package Manager
+      +
+Applications
+      =
+Linux Distribution
+```
+
+Examples:
+
+* Ubuntu
+* Red Hat Enterprise Linux (RHEL)
+* SUSE Linux Enterprise
+* Debian
+* Fedora
+* Arch Linux
+
+---
+## Linux and GNU
+The **GNU Project**, started by **Richard Stallman**, had already developed many important Unix-like tools:
+* `bash`
+* `gcc`
+* `coreutils`
+* `glibc`
+
+When the Linux kernel was combined with GNU tools, a complete operating system environment became possible.
+This is why you may sometimes hear the term:
+
+**GNU/Linux**
+
+---
+
+## 1990s – Linux grows
+
+Linux became popular because it was:
+
+* Free and open source
+* Customizable
+* Stable
+* Portable
+* Community-driven
+
+Linux was increasingly used for:
+
+* Web servers
+* Network servers
+* Universities
+* Enterprise systems
+* Databases
+* Cloud infrastructure
+* Enterprise applications
+
+---
+
+## 2010s – Cloud and DevOps accelerate Linux
+
+Linux became the foundation of modern infrastructure.
+
+It became heavily used in:
+
+* AWS
+* Microsoft Azure
+* Google Cloud
+* Docker
+* Kubernetes
+* CI/CD
+* DevOps
+* Infrastructure as Code
+
+For example, when you create an **Azure Linux VM**, you may select:
+
+```text
+Ubuntu
+RHEL
+SUSE
+Debian
+```
+
+These are different **Linux distributions** using the Linux kernel.
+
+---
+
+# 3. Linux Today
+
+Today, Linux is one of the most important operating system technologies in the world.
+
+It is used in:
+
+### Cloud Computing
+
+Most cloud platforms offer Linux virtual machines.
+
+```text
+Azure VM
+AWS EC2
+Google Compute Engine
+```
+
+### Containers
+
+Docker containers commonly run on Linux technologies.
+
+```text
+Docker
+    ↓
+Linux Kernel Features
+    ↓
+Containers
+```
+
+### Kubernetes
+
+Kubernetes worker nodes commonly run Linux.
+
+### Supercomputers
+
+Linux is widely used in high-performance computing.
+
+### Networking
+
+Many routers, firewalls, and network devices use Linux-based operating systems.
+
+### Android
+
+Android uses the **Linux kernel** as its foundation.
+
+### DevOps
+
+Linux is extremely important for:
+
+* Bash scripting
+* Jenkins
+* Git
+* Docker
+* Kubernetes
+* Ansible
+* Terraform
+* CI/CD pipelines
+
+For your **Azure Cloud and DevOps path**, Linux is especially important because many production workloads and DevOps tools run on Linux.
+
+---
+
+# 4. Linux vs Unix
+
+| Feature      | Unix                          | Linux                              |
+| ------------ | ----------------------------- | ---------------------------------- |
+| Origin       | Created at Bell Labs          | Created by Linus Torvalds          |
+| Initial year | 1969                          | 1991                               |
+| Type         | Operating system family       | Unix-like kernel/OS family         |
+| Source code  | Mostly proprietary/commercial | Open source                        |
+| License      | Various commercial licenses   | Mainly GPL                         |
+| Cost         | Often commercial              | Many distributions are free        |
+| Development  | Company/vendor controlled     | Global open-source community       |
+| Examples     | AIX, Solaris, HP-UX           | Ubuntu, RHEL, SUSE, Debian         |
+| Usage        | Enterprise legacy systems     | Cloud, DevOps, servers, containers |
+| Hardware     | Often vendor-specific         | Runs on many hardware platforms    |
+
+---
+
+# Simple Timeline
+
+```text
+1960s
+   ↓
+Multics Project
+   ↓
+1969
+Unix created at Bell Labs
+   ↓
+1970s
+Unix spreads in universities
+   ↓
+1980s
+BSD, AIX, Solaris, HP-UX emerge
+   ↓
+1991
+Linus Torvalds creates Linux kernel
+   ↓
+1990s
+Linux grows as open-source Unix-like OS
+   ↓
+2000s
+Linux enters enterprise
+   ↓
+2010s
+Cloud + DevOps + Containers
+   ↓
+Today
+Linux powers cloud, servers, Kubernetes,
+containers, networking, and Android
+```
+
+## The key difference to remember
+
+**Unix came first. Linux was inspired by Unix but was independently developed as an open-source Unix-like operating system kernel.**
+
+A simple analogy:
+
+> **Unix is like the original family of operating systems. Linux is a later, open-source system inspired by Unix's design principles.**
