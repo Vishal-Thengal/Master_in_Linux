@@ -1,0 +1,17 @@
+Below Are the methods to setup Linux On your local Windows machine -
+
+1- Virtual Box
+2- Cloud Provider - AWS / Azure
+3- Docker Container
+
+
+
+Using Docker Container - 
+
+1 - Install Docker Desktop for Windows from the official Docker website. 
+(https://docs.docker.com/desktop/setup/install/windows-install/)
+
+2- Open Powershell -
+docker --version 
+
+3- 
